@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teia – sites para pequenos negócios</title>
+<meta name="description" content="A Teia cria sites para pequenos negócios: cardápio, planos e preços, WhatsApp e Instagram num só lugar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🕸️%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#EEF1F5;--ink:#141830;--thread:#3342C8;--soft:#D9DEF5;--line:#C9D0E4;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.05rem/1.6 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--thread);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;position:relative;z-index:2}
+.logo{font-weight:800;font-size:1.6rem;letter-spacing:-.04em;text-decoration:none}
+nav a{margin-left:18px;text-decoration:none;font-weight:600}
+nav a:hover{color:var(--thread)}
+.hero{position:relative;overflow:hidden;padding:36px 0 84px}
+.web{position:absolute;right:-110px;top:-40px;width:440px;max-width:none;z-index:0}
+.web line,.web polygon{fill:none;stroke:var(--thread);stroke-width:1.2;stroke-opacity:.45;stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 1.6s ease-out forwards}
+.web polygon{animation-delay:.9s}
+.web circle{fill:var(--thread);opacity:0;animation:pop .4s ease-out 2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{to{opacity:1}}
+.hero-content{position:relative;z-index:1;padding-top:120px}
+h1{font-size:clamp(2.5rem,9.5vw,4.8rem);font-weight:800;line-height:1.02;letter-spacing:-.035em;margin:0 0 20px;max-width:13ch}
+.lead{font-size:1.2rem;max-width:34ch;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--paper)}
+.btn.main:hover{background:var(--thread);border-color:var(--thread)}
+.btn.alt:hover{background:var(--soft)}
+section{padding:56px 0}
+h2{font-size:clamp(1.8rem,6vw,2.6rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0 0 28px}
+h3{font-size:1.5rem;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:0 0 8px}
+.cases{border-left:2px solid var(--thread);margin-left:6px;padding-left:22px;display:grid;gap:44px}
+.case{position:relative;display:grid;gap:18px}
+.case::before{content:"";position:absolute;left:-30px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--thread);border:3px solid var(--paper)}
+.case p{margin:0;max-width:52ch}
+.mock{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;max-width:420px}
+.mock b{display:block;padding:20px 16px;color:#fff;background:var(--c);font-size:1.15rem;letter-spacing:-.01em}
+.mock div{padding:14px 16px;display:grid;gap:7px}
+.mock i{display:block;height:7px;border-radius:4px;background:var(--line)}
+.mock i:nth-child(1){width:88%}.mock i:nth-child(2){width:64%}.mock i:nth-child(3){width:76%}
+.services{list-style:none;margin:0;padding:0}
+.services li{padding:22px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.services li:last-child{border-bottom:1px solid var(--line)}
+.services strong{font-size:1.2rem;letter-spacing:-.01em}
+.services span{max-width:52ch}
+.contact{background:var(--ink);color:var(--paper);border-radius:18px;padding:44px 26px;margin-bottom:56px}
+.contact h2{margin-bottom:12px}
+.contact p{margin:0 0 26px;max-width:40ch}
+.contact .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.contact .btn:hover{background:var(--soft)}
+footer{padding:0 0 40px;font-size:.95rem}
+@media(min-width:760px){
+ .web{right:-40px;top:-70px;width:620px}
+ .hero-content{padding-top:90px}
+ .case{grid-template-columns:1fr 1fr;align-items:start;gap:32px}
+ .services li{grid-template-columns:1fr 1.4fr;gap:24px}
+ .contact{padding:56px 44px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .web line,.web polygon{animation:none;stroke-dashoffset:0}
+ .web circle{animation:none;opacity:1}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header>
+  <a class="logo" href="#">teia</a>
+  <nav><a href="#trabalhos">Trabalhos</a><a href="#contato">Contato</a></nav>
+ </header>
+
+ <div class="hero">
+  <svg class="web" viewBox="0 0 400 400" aria-hidden="true">
+   <line x1="200" y1="200" x2="390" y2="200"/><line x1="200" y1="200" x2="334.4" y2="334.4"/>
+   <line x1="200" y1="200" x2="200" y2="390"/><line x1="200" y1="200" x2="65.6" y2="334.4"/>
+   <line x1="200" y1="200" x2="10" y2="200"/><line x1="200" y1="200" x2="65.6" y2="65.6"/>
+   <line x1="200" y1="200" x2="200" y2="10"/><line x1="200" y1="200" x2="334.4" y2="65.6"/>
+   <polygon points="250,200 235.4,235.4 200,250 164.6,235.4 150,200 164.6,164.6 200,150 235.4,164.6"/>
+   <polygon points="300,200 270.7,270.7 200,300 129.3,270.7 100,200 129.3,129.3 200,100 270.7,129.3"/>
+   <polygon points="350,200 306.1,306.1 200,350 93.9,306.1 50,200 93.9,93.9 200,50 306.1,93.9"/>
+   <circle cx="200" cy="200" r="6"/><circle cx="300" cy="200" r="4"/><circle cx="129.3" cy="270.7" r="4"/><circle cx="200" cy="50" r="4"/>
+  </svg>
+  <div class="hero-content">
+   <h1>Ligamos o seu negócio aos clientes.</h1>
+   <p class="lead">A Teia cria sites para pequenos negócios: cardápio, planos e preços, WhatsApp e Instagram num só lugar.</p>
+   <div class="btns">
+    <a class="btn main" href="https://wa.me/55DDDNUMERO?text=Oi%2C%20vim%20pelo%20portf%C3%B3lio%20da%20Teia">Pedir orçamento</a>
+    <a class="btn alt" href="#trabalhos">Ver trabalhos</a>
+   </div>
+  </div>
+ </div>
+
+ <section id="trabalhos">
+  <h2>Trabalhos</h2>
+  <div class="cases">
+   <article class="case">
+    <div>
+     <h3>Santo Bento Hambúrguer e Espetos</h3>
+     <p>Site com a logo da casa e o cardápio completo. O cliente vê os produtos, liga para a loja ou pede direto pelo iFood e pela Keeta.</p>
+    </div>
+    <div class="mock" style="--c:#B3261E" aria-hidden="true"><b>Santo Bento</b><div><i></i><i></i><i></i></div></div>
+   </article>
+   <article class="case">
+    <div>
+     <h3>Itiban Tabletennis</h3>
+     <p>Site do espaço de tênis de mesa com os planos de aulas em grupo e particulares, o valor do day use, o endereço, o WhatsApp e o Instagram.</p>
+    </div>
+    <div class="mock" style="--c:#1F7A4D" aria-hidden="true"><b>Itiban TT</b><div><i></i><i></i><i></i></div></div>
+   </article>
+  </div>
+ </section>
+
+ <section>
+  <h2>O que a Teia faz</h2>
+  <ul class="services">
+   <li><strong>Sites de uma página</strong><span>Rápidos no celular, com o que o cliente procura logo no começo.</span></li>
+   <li><strong>Cardápios e tabelas de preços</strong><span>Produtos, planos e valores organizados e fáceis de ler.</span></li>
+   <li><strong>WhatsApp, Instagram e delivery</strong><span>Botões que levam o cliente direto ao seu atendimento e aos apps de pedido.</span></li>
+  </ul>
+ </section>
+
+ <section class="contact" id="contato">
+  <h2>Vamos conversar?</h2>
+  <p>Conte o que o seu negócio precisa e a gente propõe um site com um valor justo.</p>
+  <a class="btn" href="https://wa.me/55DDDNUMERO?text=Oi%2C%20vim%20pelo%20portf%C3%B3lio%20da%20Teia">Chamar no WhatsApp</a>
+ </section>
+
+ <footer>© 2026 Teia</footer>
+</div>
+</body>
+</html>
